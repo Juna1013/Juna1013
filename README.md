@@ -43,6 +43,7 @@
 ### 📚 Framework & Tools
 <p>
   <img alt="React" src="https://img.shields.io/badge/-React-45b8d8?style=flat-square&logo=react&logoColor=white" />
+  <img alt="Arduino" src="https://img.shields.io/badge/-Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" />
   <img alt="Vue.js" src="https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
   <img alt="micro:bit" src="https://img.shields.io/badge/-micro%3Abit-00A651?style=flat-square&logo=microbit&logoColor=white" />
   <img alt="Colab" src="https://img.shields.io/badge/-Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white" />
